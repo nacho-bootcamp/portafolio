@@ -6,6 +6,8 @@ import { TypeAnimation } from "react-type-animation";
 import { motion } from "framer-motion"
 
 function Hero() {
+  let anioActual = new Date().getFullYear();
+  let anioProgramando = anioActual - 2021
   return (
     <section
       id="Inicio"
@@ -55,7 +57,7 @@ function Hero() {
               visible: { opacity: 1, x: 0 },
             }} className="text-center text-2xl py-8 xl:text-lg xl:py-[40px] text-gray-400 font-black">
             Soy un desarrollador FullStack apasionado con la <br /> programacion
-            y tengo 2 años de experiencia en <br />
+            y tengo {anioProgramando} años de experiencia en <br />
             este increible mundo .
           </motion.p>
           <div className="flex gap-8 justify-center">

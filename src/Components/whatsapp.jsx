@@ -2,7 +2,8 @@ import React from "react";
 import { AiOutlineWhatsApp } from "react-icons/ai";
 
 const WhatsAppButton = () => {
-  const phoneNumber = "543884686043"; // Reemplaza con tu número de teléfono
+  // const phoneNumber = process.env.NUM_TEL; // Reemplaza con tu número de teléfono
+  const phoneNumber = "543884686043";
 
   const handleWhatsAppClick = () => {
     // Construye el enlace de WhatsApp con el número de teléfono

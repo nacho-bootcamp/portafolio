@@ -9,6 +9,12 @@ const Formulario = () => {
     message: "",
   });
 
+  const [number, setNumber] = useState(0)
+
+  const increment = () => {
+    setNumber(prevCount => prevCount + 1);
+  };
+
   const form = useRef();
 
   const onSubmit = (e) => {
@@ -122,6 +128,7 @@ const Formulario = () => {
         </div>
         <div className=" flex justify-center mb-24">
           <button
+            onClick={increment}
             disabled={habilitar()}
             className={`w-[146px] h-[46px] text-white font-bold rounded-lg  ${habilitar() ? "cursor-not-allowed bg-gray-500" : "bg-two"
               }`}
